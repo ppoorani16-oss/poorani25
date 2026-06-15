@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Poorani – Aspiring Data Analyst | B.Tech AI & Data Science, JCT College of Engineering. Skilled in Python, SQL, Power BI, Excel, and Machine Learning." />
+  <meta name="keywords" content="Poorani, Data Analyst, Python, SQL, Power BI, Machine Learning, Portfolio" />
+  <meta name="author" content="Poorani" />
+  <title>Poorani | Aspiring Data Analyst</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav id="navbar" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Poorani Home">
+        <span class="logo-bracket">&lt;</span>Poorani<span class="logo-bracket">/&gt;</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certs</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO / HOME ===================== -->
+  <section id="home" class="hero-section" aria-label="Introduction">
+    <!-- Decorative floating blobs -->
+    <div class="blob blob-1" aria-hidden="true"></div>
+    <div class="blob blob-2" aria-hidden="true"></div>
+    <div class="blob blob-3" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-text" data-aos="fade-right">
+        <p class="hero-eyebrow">👋 Hello, I'm</p>
+        <h1 class="hero-name">Poorani</h1>
+        <div class="hero-title-wrap">
+          <span class="hero-title-static">Aspiring </span>
+          <span class="hero-title-typed" id="typed-text" aria-live="polite"></span>
+          <span class="cursor" aria-hidden="true">|</span>
+        </div>
+        <p class="hero-description">
+          A passionate B.Tech student in Artificial Intelligence &amp; Data Science
+          at JCT College of Engineering, driven by the power of data to tell
+          stories and solve real-world problems.
+        </p>
+        <div class="hero-buttons">
+          <a href="#" class="btn btn-primary" download aria-label="Download Resume">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Resume
+          </a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+        <!-- Quick stat pills -->
+        <div class="hero-stats">
+          <div class="stat-pill">
+            <strong>3+</strong><span>Projects</span>
+          </div>
+          <div class="stat-pill">
+            <strong>5+</strong><span>Certifications</span>
+          </div>
+          <div class="stat-pill">
+            <strong>AI &amp; DS</strong><span>Specialization</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Profile photo placeholder -->
+      <div class="hero-image-wrap" data-aos="fade-left">
+        <div class="hero-image-ring" aria-hidden="true"></div>
+        <div class="hero-image-placeholder" role="img" aria-label="Poorani's profile photo">
+          <svg class="profile-icon" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="60" cy="42" r="24" fill="rgba(255,255,255,0.25)"/>
+            <path d="M16 104c0-24.3 19.7-44 44-44s44 19.7 44 44" stroke="rgba(255,255,255,0.25)" stroke-width="4" fill="none"/>
+          </svg>
+          <p class="photo-hint">Add your photo here</p>
+        </div>
+        <!-- Tech badge orbit -->
+        <div class="badge badge-python" aria-hidden="true">Python</div>
+        <div class="badge badge-sql" aria-hidden="true">SQL</div>
+        <div class="badge badge-powerbi" aria-hidden="true">Power BI</div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll</span>
+    </a>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="section about-section" aria-label="About Me">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-eyebrow">Get to Know Me</p>
+        <h2 class="section-title">About Me</h2>
+        <div class="title-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image-col" data-aos="fade-right">
+          <div class="about-image-card">
+            <div class="about-img-placeholder" role="img" aria-label="About Poorani">
+              <svg viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="80" cy="60" r="36" fill="var(--blue-200)"/>
+                <path d="M8 160c0-39.8 32.2-72 72-72s72 32.2 72 72" stroke="var(--blue-300)" stroke-width="6" fill="none"/>
+              </svg>
+            </div>
+            <div class="about-card-accent" aria-hidden="true">
+              <span>B.Tech</span>
+              <span>AI &amp; DS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text-col" data-aos="fade-left">
+          <h3 class="about-greeting">Turning Data into Decisions</h3>
+          <p class="about-para">
+            I'm <strong>Poorani</strong>, a dedicated B.Tech student specialising in Artificial
+            Intelligence and Data Science at JCT College of Engineering. My journey into
+            data began with a curiosity for patterns — why things happen, what numbers
+            hide, and how insights can drive smarter choices.
+          </p>
+          <p class="about-para">
+            I work with <strong>Python, SQL, Power BI, and Excel</strong> to collect, clean,
+            analyse, and visualise data. I'm deeply interested in machine learning and how
+            predictive models can make businesses and institutions more efficient.
+          </p>
+          <p class="about-para">
+            Outside coursework, I take on real-world dataset projects, attend workshops,
+            and continuously sharpen my analytical thinking. My goal is to become a
+            <strong>Data Analyst</strong> who bridges technical depth with clear communication.
+          </p>
+
+          <div class="about-info-grid">
+            <div class="info-item"><span class="info-label">Degree</span><span class="info-value">B.Tech AI &amp; DS</span></div>
+            <div class="info-item"><span class="info-label">College</span><span class="info-value">JCT College of Engineering</span></div>
+            <div class="info-item"><span class="info-label">Location</span><span class="info-value">Tamil Nadu, India</span></div>
+            <div class="info-item"><span class="info-label">Goal</span><span class="info-value">Data Analyst</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION ===================== -->
+  <section id="education" class="section education-section" aria-label="Education">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-eyebrow">Academic Background</p>
+        <h2 class="section-title">Education</h2>
+        <div class="title-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="timeline" role="list">
+        <!-- Item 1 -->
+        <div class="timeline-item" data-aos="fade-up" role="listitem">
+          <div class="timeline-dot" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-top">
+              <h3>B.Tech – Artificial Intelligence &amp; Data Science</h3>
+              <span class="timeline-badge current">Current</span>
+            </div>
+            <p class="timeline-org">JCT College of Engineering &amp; Technology</p>
+            <p class="timeline-period">
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              2022 – 2026
+            </p>
+            <p class="timeline-desc">
+              Pursuing a four-year undergraduate programme focusing on AI algorithms,
+              data engineering, statistical modelling, machine learning, and business
+              intelligence tools. Active participant in technical clubs and workshops.
+            </p>
+            <div class="timeline-tags">
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Data Analytics</span>
+              <span class="tag">Python</span>
+              <span class="tag">Statistics</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 – HSC -->
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="100" role="listitem">
+          <div class="timeline-dot" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-top">
+              <h3>Higher Secondary Certificate (HSC)</h3>
+              <span class="timeline-badge completed">Completed</span>
+            </div>
+            <p class="timeline-org">Tamil Nadu State Board</p>
+            <p class="timeline-period">
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              2020 – 2022
+            </p>
+            <p class="timeline-desc">
+              Completed higher secondary education with a focus on Computer Science,
+              Mathematics, and Physics. Built a strong analytical foundation that
+              fuelled interest in data and technology.
+            </p>
+            <div class="timeline-tags">
+              <span class="tag">Computer Science</span>
+              <span class="tag">Mathematics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section id="skills" class="section skills-section" aria-label="Skills">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-eyebrow">What I Work With</p>
+        <h2 class="section-title">Skills</h2>
+        <div class="title-line" aria-hidden="true"></div>
+      </div>
+
+      <!-- Technical Skills Cards -->
+      <h3 class="skills-subtitle" data-aos="fade-up">Technical Skills</h3>
+      <div class="skills-card-grid">
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="skill-icon skill-icon--python" aria-hidden="true">🐍</div>
+          <h4>Python</h4>
+          <div class="skill-bar-wrap" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Python proficiency 85%">
+            <div class="skill-bar" data-width="85"></div>
+          </div>
+          <span class="skill-percent">85%</span>
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="60">
+          <div class="skill-icon skill-icon--sql" aria-hidden="true">🗄️</div>
+          <h4>SQL</h4>
+          <div class="skill-bar-wrap" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="SQL proficiency 80%">
+            <div class="skill-bar" data-width="80"></div>
+          </div>
+          <span class="skill-percent">80%</span>
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="120">
+          <div class="skill-icon skill-icon--excel" aria-hidden="true">📊</div>
+          <h4>Excel</h4>
+          <div class="skill-bar-wrap" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Excel proficiency 88%">
+            <div class="skill-bar" data-width="88"></div>
+          </div>
+          <span class="skill-percent">88%</span>
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="180">
+          <div class="skill-icon skill-icon--powerbi" aria-hidden="true">📈</div>
+          <h4>Power BI</h4>
+          <div class="skill-bar-wrap" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" aria-label="Power BI proficiency 78%">
+            <div class="skill-bar" data-width="78"></div>
+          </div>
+          <span class="skill-percent">78%</span>
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="240">
+          <div class="skill-icon skill-icon--tableau" aria-hidden="true">📉</div>
+          <h4>Tableau</h4>
+          <div class="skill-bar-wrap" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="Tableau proficiency 70%">
+            <div class="skill-bar" data-width="70"></div>
+          </div>
+          <span class="skill-percent">70%</span>
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="skill-icon skill-icon--ml" aria-hidden="true">🤖</div>
+          <h4>Machine Learning</h4>
+          <div class="skill-bar-wrap" role="progressbar" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100" aria-label="Machine Learning proficiency 72%">
+            <div class="skill-bar" data-width="72"></div>
+          </div>
+          <span class="skill-percent">72%</span>
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="360">
+          <div class="skill-icon skill-icon--viz" aria-hidden="true">🎨</div>
+          <h4>Data Visualisation</h4>
+          <div class="skill-bar-wrap" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Data Visualisation proficiency 82%">
+            <div class="skill-bar" data-width="82"></div>
+          </div>
+          <span class="skill-percent">82%</span>
+        </div>
+
+      </div>
+
+      <!-- Soft Skills -->
+      <h3 class="skills-subtitle" data-aos="fade-up" style="margin-top:3rem;">Soft Skills</h3>
+      <div class="soft-skills-grid">
+        <div class="soft-skill-card" data-aos="zoom-in" data-aos-delay="0">
+          <div class="soft-icon" aria-hidden="true">💬</div>
+          <p>Communication</p>
+        </div>
+        <div class="soft-skill-card" data-aos="zoom-in" data-aos-delay="80">
+          <div class="soft-icon" aria-hidden="true">🤝</div>
+          <p>Teamwork</p>
+        </div>
+        <div class="soft-skill-card" data-aos="zoom-in" data-aos-delay="160">
+          <div class="soft-icon" aria-hidden="true">🔍</div>
+          <p>Problem Solving</p>
+        </div>
+        <div class="soft-skill-card" data-aos="zoom-in" data-aos-delay="240">
+          <div class="soft-icon" aria-hidden="true">🏆</div>
+          <p>Leadership</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section id="projects" class="section projects-section" aria-label="Projects">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-eyebrow">What I've Built</p>
+        <h2 class="section-title">Projects</h2>
+        <div class="title-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="project-img-placeholder" aria-label="Superstore Sales Analysis preview">
+            <div class="project-img-icon" aria-hidden="true">🛒</div>
+          </div>
+          <div class="project-body">
+            <div class="project-number" aria-hidden="true">01</div>
+            <h3>Superstore Sales Analysis</h3>
+            <p class="project-desc">
+              Analysed a large retail dataset to uncover regional sales trends, 
+              profitability drivers, and category-level performance using Python 
+              and interactive dashboards.
+            </p>
+            <div class="project-insights">
+              <p class="insight-label">Key Insights</p>
+              <ul>
+                <li>West region generated 31% of total revenue</li>
+                <li>Office supplies had the highest volume but lowest margins</li>
+                <li>Discounts above 30% consistently led to negative profit</li>
+              </ul>
+            </div>
+            <div class="project-tools">
+              <span class="tool-tag">Python</span>
+              <span class="tool-tag">Pandas</span>
+              <span class="tool-tag">Matplotlib</span>
+              <span class="tool-tag">Power BI</span>
+            </div>
+            <a href="#" class="btn btn-sm" aria-label="View Superstore Sales Analysis project">View Project →</a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-img-placeholder project-img--blue" aria-label="Student Performance Analysis preview">
+            <div class="project-img-icon" aria-hidden="true">🎓</div>
+          </div>
+          <div class="project-body">
+            <div class="project-number" aria-hidden="true">02</div>
+            <h3>Student Performance Analysis</h3>
+            <p class="project-desc">
+              Explored academic performance data to identify factors influencing 
+              student outcomes — including attendance, parental education, and 
+              study time — using statistical analysis and ML classification.
+            </p>
+            <div class="project-insights">
+              <p class="insight-label">Key Insights</p>
+              <ul>
+                <li>Study time was the strongest positive predictor of grades</li>
+                <li>Attendance below 70% correlated with a 40% pass-rate drop</li>
+                <li>Parental education level had a moderate influence on outcomes</li>
+              </ul>
+            </div>
+            <div class="project-tools">
+              <span class="tool-tag">Python</span>
+              <span class="tool-tag">Scikit-learn</span>
+              <span class="tool-tag">Seaborn</span>
+              <span class="tool-tag">Excel</span>
+            </div>
+            <a href="#" class="btn btn-sm" aria-label="View Student Performance Analysis project">View Project →</a>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-img-placeholder project-img--dark" aria-label="LMS Issue Tracking Dashboard preview">
+            <div class="project-img-icon" aria-hidden="true">📋</div>
+          </div>
+          <div class="project-body">
+            <div class="project-number" aria-hidden="true">03</div>
+            <h3>LMS Issue Tracking Dashboard</h3>
+            <p class="project-desc">
+              Designed and built an interactive Power BI dashboard for a Learning 
+              Management System to monitor reported issues, resolution times, and 
+              support team performance across departments.
+            </p>
+            <div class="project-insights">
+              <p class="insight-label">Key Insights</p>
+              <ul>
+                <li>Average resolution time reduced by 18% after tracking began</li>
+                <li>Login-related issues accounted for 45% of all tickets</li>
+                <li>Priority flagging improved SLA compliance to 92%</li>
+              </ul>
+            </div>
+            <div class="project-tools">
+              <span class="tool-tag">Power BI</span>
+              <span class="tool-tag">SQL</span>
+              <span class="tool-tag">Excel</span>
+              <span class="tool-tag">DAX</span>
+            </div>
+            <a href="#" class="btn btn-sm" aria-label="View LMS Issue Tracking Dashboard project">View Project →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CERTIFICATIONS ===================== -->
+  <section id="certifications" class="section cert-section" aria-label="Certifications">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-eyebrow">Credentials</p>
+        <h2 class="section-title">Certifications</h2>
+        <div class="title-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="cert-grid">
+
+        <div class="cert-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="cert-img-placeholder" role="img" aria-label="Python for Data Science certificate placeholder">
+            <span class="cert-img-icon" aria-hidden="true">🐍</span>
+          </div>
+          <div class="cert-body">
+            <h4>Python for Data Science</h4>
+            <p class="cert-issuer">IBM / Coursera</p>
+            <p class="cert-year">2024</p>
+            <a href="#" class="cert-link" aria-label="View Python for Data Science certificate">View Certificate ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="cert-img-placeholder cert-img--green" role="img" aria-label="SQL Fundamentals certificate placeholder">
+            <span class="cert-img-icon" aria-hidden="true">🗄️</span>
+          </div>
+          <div class="cert-body">
+            <h4>SQL Fundamentals</h4>
+            <p class="cert-issuer">HackerRank</p>
+            <p class="cert-year">2024</p>
+            <a href="#" class="cert-link" aria-label="View SQL Fundamentals certificate">View Certificate ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-card" data-aos="fade-up" data-aos-delay="160">
+          <div class="cert-img-placeholder cert-img--orange" role="img" aria-label="Power BI Essentials certificate placeholder">
+            <span class="cert-img-icon" aria-hidden="true">📊</span>
+          </div>
+          <div class="cert-body">
+            <h4>Power BI Essentials</h4>
+            <p class="cert-issuer">Microsoft Learn</p>
+            <p class="cert-year">2024</p>
+            <a href="#" class="cert-link" aria-label="View Power BI Essentials certificate">View Certificate ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-card" data-aos="fade-up" data-aos-delay="240">
+          <div class="cert-img-placeholder cert-img--purple" role="img" aria-label="Data Analysis with Python certificate placeholder">
+            <span class="cert-img-icon" aria-hidden="true">📉</span>
+          </div>
+          <div class="cert-body">
+            <h4>Data Analysis with Python</h4>
+            <p class="cert-issuer">freeCodeCamp</p>
+            <p class="cert-year">2023</p>
+            <a href="#" class="cert-link" aria-label="View Data Analysis with Python certificate">View Certificate ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-card" data-aos="fade-up" data-aos-delay="320">
+          <div class="cert-img-placeholder cert-img--teal" role="img" aria-label="Machine Learning Foundations certificate placeholder">
+            <span class="cert-img-icon" aria-hidden="true">🤖</span>
+          </div>
+          <div class="cert-body">
+            <h4>Machine Learning Foundations</h4>
+            <p class="cert-issuer">Google / Coursera</p>
+            <p class="cert-year">2023</p>
+            <a href="#" class="cert-link" aria-label="View Machine Learning Foundations certificate">View Certificate ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ACHIEVEMENTS ===================== -->
+  <section id="achievements" class="section achievements-section" aria-label="Achievements">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-eyebrow">Highlights</p>
+        <h2 class="section-title">Achievements</h2>
+        <div class="title-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="achievements-grid">
+
+        <div class="achievement-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="ach-icon-wrap" aria-hidden="true">🎓</div>
+          <div class="ach-content">
+            <span class="ach-category">Workshop</span>
+            <h4>Data Analytics Bootcamp</h4>
+            <p>Completed a 2-day intensive bootcamp on data cleaning, exploratory data analysis, and dashboard creation using real-world datasets.</p>
+          </div>
+        </div>
+
+        <div class="achievement-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="ach-icon-wrap" aria-hidden="true">🏆</div>
+          <div class="ach-content">
+            <span class="ach-category">Competition</span>
+            <h4>Intra-College Datathon</h4>
+            <p>Participated in a college-level datathon, presenting data-driven solutions for educational outcome improvement to a panel of faculty judges.</p>
+          </div>
+        </div>
+
+        <div class="achievement-card" data-aos="fade-up" data-aos-delay="160">
+          <div class="ach-icon-wrap" aria-hidden="true">📝</div>
+          <div class="ach-content">
+            <span class="ach-category">Academic Activity</span>
+            <h4>Technical Paper Presentation</h4>
+            <p>Presented a technical paper on "Predictive Analytics in Healthcare" at a departmental seminar, earning appreciation from academic reviewers.</p>
+          </div>
+        </div>
+
+        <div class="achievement-card" data-aos="fade-up" data-aos-delay="240">
+          <div class="ach-icon-wrap" aria-hidden="true">🌐</div>
+          <div class="ach-content">
+            <span class="ach-category">Workshop</span>
+            <h4>SQL &amp; Database Design Workshop</h4>
+            <p>Attended a hands-on workshop covering advanced SQL queries, database normalisation, and performance optimisation techniques.</p>
+          </div>
+        </div>
+
+        <div class="achievement-card" data-aos="fade-up" data-aos-delay="320">
+          <div class="ach-icon-wrap" aria-hidden="true">🎯</div>
+          <div class="ach-content">
+            <span class="ach-category">Academic Activity</span>
+            <h4>Student Club – Data Science Cell</h4>
+            <p>Active member of the college Data Science cell, contributing to peer learning sessions, project exhibitions, and knowledge-sharing events.</p>
+          </div>
+        </div>
+
+        <div class="achievement-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="ach-icon-wrap" aria-hidden="true">💡</div>
+          <div class="ach-content">
+            <span class="ach-category">Competition</span>
+            <h4>Hackathon – Smart India Preliminary</h4>
+            <p>Part of a team that built a data-driven student performance prediction tool during the preliminary round of Smart India Hackathon.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LEARNING JOURNEY ===================== -->
+  <section id="learning" class="section learning-section" aria-label="Learning Journey">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-eyebrow">Ongoing Growth</p>
+        <h2 class="section-title">Learning Journey</h2>
+        <div class="title-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="learning-grid">
+        <div class="learning-bars-col" data-aos="fade-right">
+          <div class="learn-item">
+            <div class="learn-label">
+              <span>Data Analysis with Python</span>
+              <span class="learn-pct">90%</span>
+            </div>
+            <div class="learn-track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Data Analysis with Python 90%">
+              <div class="learn-fill" data-width="90"></div>
+            </div>
+          </div>
+          <div class="learn-item">
+            <div class="learn-label">
+              <span>SQL &amp; Database Management</span>
+              <span class="learn-pct">80%</span>
+            </div>
+            <div class="learn-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="SQL 80%">
+              <div class="learn-fill" data-width="80"></div>
+            </div>
+          </div>
+          <div class="learn-item">
+            <div class="learn-label">
+              <span>Power BI Dashboard Design</span>
+              <span class="learn-pct">78%</span>
+            </div>
+            <div class="learn-track" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" aria-label="Power BI 78%">
+              <div class="learn-fill" data-width="78"></div>
+            </div>
+          </div>
+          <div class="learn-item">
+            <div class="learn-label">
+              <span>Machine Learning Algorithms</span>
+              <span class="learn-pct">72%</span>
+            </div>
+            <div class="learn-track" role="progressbar" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100" aria-label="Machine Learning 72%">
+              <div class="learn-fill" data-width="72"></div>
+            </div>
+          </div>
+          <div class="learn-item">
+            <div class="learn-label">
+              <span>Statistics &amp; Probability</span>
+              <span class="learn-pct">85%</span>
+            </div>
+            <div class="learn-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Statistics 85%">
+              <div class="learn-fill" data-width="85"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="learning-text-col" data-aos="fade-left">
+          <h3>Always Learning, Always Growing</h3>
+          <p>
+            My learning journey is driven by hands-on projects, online courses, and
+            real dataset exploration. I believe in learning by doing — every bar here
+            represents hours of practice, not just theory.
+          </p>
+          <p>
+            Currently deepening my knowledge in machine learning model evaluation
+            and advanced DAX for Power BI reporting. Next on my list: storytelling
+            with data and advanced SQL window functions.
+          </p>
+          <div class="learning-chips">
+            <span class="chip">📚 Currently Learning</span>
+            <span class="chip-val">Advanced DAX &amp; Data Storytelling</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RESUME ===================== -->
+  <section id="resume" class="section resume-section" aria-label="Resume">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-eyebrow">My CV</p>
+        <h2 class="section-title">Resume</h2>
+        <div class="title-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="resume-preview" data-aos="fade-up">
+        <div class="resume-card">
+          <div class="resume-thumb" aria-hidden="true">
+            <div class="resume-lines">
+              <div class="resume-line rline-title"></div>
+              <div class="resume-line rline-sub"></div>
+              <div class="resume-line rline-full"></div>
+              <div class="resume-line rline-full"></div>
+              <div class="resume-line rline-half"></div>
+              <div class="resume-line rline-full" style="margin-top:1rem"></div>
+              <div class="resume-line rline-three"></div>
+              <div class="resume-line rline-full"></div>
+              <div class="resume-line rline-full"></div>
+            </div>
+          </div>
+          <div class="resume-info">
+            <h3>Poorani's Resume</h3>
+            <p>B.Tech AI &amp; Data Science | JCT College of Engineering</p>
+            <ul class="resume-highlights">
+              <li>✔ Academic background &amp; projects</li>
+              <li>✔ Technical &amp; soft skills</li>
+              <li>✔ Certifications &amp; achievements</li>
+            </ul>
+            <a href="#" class="btn btn-primary" download aria-label="Download resume PDF">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" class="section contact-section" aria-label="Contact Me">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-eyebrow">Let's Connect</p>
+        <h2 class="section-title">Contact Me</h2>
+        <div class="title-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info" data-aos="fade-right">
+          <h3>Get in Touch</h3>
+          <p>I'm open to data analyst roles, internships, collaborations, and
+             knowledge-sharing opportunities. Feel free to reach out!</p>
+          <div class="contact-links">
+            <a href="mailto:poorani@example.com" class="contact-item" aria-label="Send email to Poorani">
+              <div class="contact-item-icon" aria-hidden="true">
+                <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+              </div>
+              <div>
+                <span class="contact-item-label">Email</span>
+                <span class="contact-item-val">poorani@example.com</span>
+              </div>
+            </a>
+            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="contact-item" aria-label="Poorani's LinkedIn profile">
+              <div class="contact-item-icon" aria-hidden="true">
+                <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.027-3.04-1.852-3.04-1.854 0-2.137 1.448-2.137 2.944v5.666H9.357V9h3.414v1.561h.05c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.284zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </div>
+              <div>
+                <span class="contact-item-label">LinkedIn</span>
+                <span class="contact-item-val">linkedin.com/in/poorani</span>
+              </div>
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="contact-item" aria-label="Poorani's GitHub profile">
+              <div class="contact-item-icon" aria-hidden="true">
+                <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              </div>
+              <div>
+                <span class="contact-item-label">GitHub</span>
+                <span class="contact-item-val">github.com/poorani</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap" data-aos="fade-left">
+          <form class="contact-form" id="contact-form" novalidate aria-label="Contact form">
+            <div class="form-group">
+              <label for="cf-name">Your Name</label>
+              <input type="text" id="cf-name" name="name" placeholder="Jane Smith" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="cf-email">Email Address</label>
+              <input type="email" id="cf-email" name="email" placeholder="jane@example.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="cf-subject">Subject</label>
+              <input type="text" id="cf-subject" name="subject" placeholder="Internship Opportunity" />
+            </div>
+            <div class="form-group">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="5" placeholder="Hi Poorani, I'd love to connect about…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <p class="form-success" id="form-success" aria-live="polite" style="display:none;">
+              ✅ Message sent! I'll get back to you soon.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo" aria-label="Back to top">
+            <span class="logo-bracket">&lt;</span>Poorani<span class="logo-bracket">/&gt;</span>
+          </a>
+          <p>Aspiring Data Analyst · B.Tech AI &amp; DS</p>
+        </div>
+        <div class="footer-links" role="navigation" aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-social" aria-label="Social media links">
+          <!-- GitHub -->
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-icon">
+            <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+          <!-- LinkedIn -->
+          <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-icon">
+            <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.027-3.04-1.852-3.04-1.854 0-2.137 1.448-2.137 2.944v5.666H9.357V9h3.414v1.561h.05c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.284zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <!-- Email -->
+          <a href="mailto:poorani@example.com" aria-label="Send Email" class="social-icon">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Poorani. Built with 💙 for Data.</p>
+      </div>
+    </div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
